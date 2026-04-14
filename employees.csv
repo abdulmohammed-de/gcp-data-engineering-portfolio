@@ -1,0 +1,6 @@
+name,department,salary
+John Smith,Engineering,95000
+Jane Doe,Finance,62000
+Ahmed Khan,Marketing,45000
+Sarah Connor,Engineering,88000
+invalid_user,HR,not_a_number
